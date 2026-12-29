@@ -1,0 +1,6 @@
+# Generated or downloaded; see README.md.
+downloads/
+tpch/sf*/
+forest/raw/
+census/raw/
+__pycache__/

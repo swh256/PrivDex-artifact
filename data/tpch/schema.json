@@ -1,0 +1,725 @@
+{
+  "benchmark": "tpch",
+  "delimiter": "|",
+  "has_header": true,
+  "tables": [
+    {
+      "name": "customer",
+      "role": "dimension",
+      "path": "raw/customer.tbl",
+      "columns": [
+        {
+          "name": "c_custkey",
+          "type": "int32",
+          "is_primary_key": true,
+          "domain_min": 1,
+          "domain_max": 150000
+        },
+        {
+          "name": "c_name",
+          "type": "string"
+        },
+        {
+          "name": "c_address",
+          "type": "string"
+        },
+        {
+          "name": "c_nationkey",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 24
+        },
+        {
+          "name": "c_phone",
+          "type": "string"
+        },
+        {
+          "name": "c_acctbal",
+          "type": "int64",
+          "domain_min": -99999,
+          "domain_max": 999999
+        },
+        {
+          "name": "c_mktsegment",
+          "type": "string",
+          "vocabulary": [
+            "AUTOMOBILE",
+            "BUILDING",
+            "FURNITURE",
+            "HOUSEHOLD",
+            "MACHINERY"
+          ]
+        },
+        {
+          "name": "c_comment",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "lineitem",
+      "role": "fact",
+      "path": "raw/lineitem.tbl",
+      "columns": [
+        {
+          "name": "l_orderkey",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 6000000
+        },
+        {
+          "name": "l_partkey",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 200000
+        },
+        {
+          "name": "l_suppkey",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 10000
+        },
+        {
+          "name": "l_linenumber",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 7
+        },
+        {
+          "name": "l_quantity",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 50
+        },
+        {
+          "name": "l_extendedprice",
+          "type": "int64",
+          "domain_min": 90000,
+          "domain_max": 10500000
+        },
+        {
+          "name": "l_discount",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 10
+        },
+        {
+          "name": "l_tax",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 8
+        },
+        {
+          "name": "l_returnflag",
+          "type": "string",
+          "vocabulary": [
+            "A",
+            "N",
+            "R"
+          ]
+        },
+        {
+          "name": "l_linestatus",
+          "type": "string",
+          "vocabulary": [
+            "F",
+            "O"
+          ]
+        },
+        {
+          "name": "l_shipdate",
+          "type": "int32",
+          "domain_min": 19920101,
+          "domain_max": 19981231
+        },
+        {
+          "name": "l_commitdate",
+          "type": "int32",
+          "domain_min": 19920101,
+          "domain_max": 19981231
+        },
+        {
+          "name": "l_receiptdate",
+          "type": "int32",
+          "domain_min": 19920101,
+          "domain_max": 19981231
+        },
+        {
+          "name": "l_shipinstruct",
+          "type": "string",
+          "vocabulary": [
+            "COLLECT COD",
+            "DELIVER IN PERSON",
+            "NONE",
+            "TAKE BACK RETURN"
+          ]
+        },
+        {
+          "name": "l_shipmode",
+          "type": "string",
+          "vocabulary": [
+            "AIR",
+            "AIR REG",
+            "FOB",
+            "MAIL",
+            "RAIL",
+            "REG AIR",
+            "SHIP",
+            "TRUCK"
+          ]
+        },
+        {
+          "name": "l_comment",
+          "type": "string"
+        },
+        {
+          "name": "l_disc_price",
+          "type": "int64",
+          "domain_min": 0,
+          "domain_max": 12000000
+        },
+        {
+          "name": "l_charge",
+          "type": "int64",
+          "domain_min": 0,
+          "domain_max": 13000000
+        },
+        {
+          "name": "l_eprice_disc",
+          "type": "int64",
+          "domain_min": 0,
+          "domain_max": 1200000
+        },
+        {
+          "name": "l_late",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 1
+        },
+        {
+          "name": "l_q12ok",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 1
+        }
+      ]
+    },
+    {
+      "name": "nation",
+      "role": "dimension",
+      "path": "raw/nation.tbl",
+      "columns": [
+        {
+          "name": "n_nationkey",
+          "type": "int32",
+          "is_primary_key": true,
+          "domain_min": 0,
+          "domain_max": 24
+        },
+        {
+          "name": "n_name",
+          "type": "string",
+          "vocabulary": [
+            "ALGERIA",
+            "ARGENTINA",
+            "BRAZIL",
+            "CANADA",
+            "CHINA",
+            "EGYPT",
+            "ETHIOPIA",
+            "FRANCE",
+            "GERMANY",
+            "INDIA",
+            "INDONESIA",
+            "IRAN",
+            "IRAQ",
+            "JAPAN",
+            "JORDAN",
+            "KENYA",
+            "MOROCCO",
+            "MOZAMBIQUE",
+            "PERU",
+            "ROMANIA",
+            "RUSSIA",
+            "SAUDI ARABIA",
+            "UNITED KINGDOM",
+            "UNITED STATES",
+            "VIETNAM"
+          ]
+        },
+        {
+          "name": "n_regionkey",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 4
+        },
+        {
+          "name": "n_comment",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "orders",
+      "role": "fact",
+      "path": "raw/orders.tbl",
+      "columns": [
+        {
+          "name": "o_orderkey",
+          "type": "int32",
+          "is_primary_key": true,
+          "domain_min": 1,
+          "domain_max": 6000000
+        },
+        {
+          "name": "o_custkey",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 150000
+        },
+        {
+          "name": "o_orderstatus",
+          "type": "string",
+          "vocabulary": [
+            "F",
+            "O",
+            "P"
+          ]
+        },
+        {
+          "name": "o_totalprice",
+          "type": "int64",
+          "domain_min": 0,
+          "domain_max": 91000000
+        },
+        {
+          "name": "o_orderdate",
+          "type": "int32",
+          "domain_min": 19920101,
+          "domain_max": 19981231
+        },
+        {
+          "name": "o_orderpriority",
+          "type": "string",
+          "vocabulary": [
+            "1-URGENT",
+            "2-HIGH",
+            "3-MEDIUM",
+            "4-NOT SPECIFIED",
+            "5-LOW"
+          ]
+        },
+        {
+          "name": "o_clerk",
+          "type": "string"
+        },
+        {
+          "name": "o_shippriority",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 0
+        },
+        {
+          "name": "o_comment",
+          "type": "string"
+        },
+        {
+          "name": "o_prio_high",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 1
+        },
+        {
+          "name": "o_prio_low",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 1
+        }
+      ]
+    },
+    {
+      "name": "part",
+      "role": "dimension",
+      "path": "raw/part.tbl",
+      "columns": [
+        {
+          "name": "p_partkey",
+          "type": "int32",
+          "is_primary_key": true,
+          "domain_min": 1,
+          "domain_max": 200000
+        },
+        {
+          "name": "p_name",
+          "type": "string"
+        },
+        {
+          "name": "p_mfgr",
+          "type": "string",
+          "vocabulary": [
+            "Manufacturer#1",
+            "Manufacturer#2",
+            "Manufacturer#3",
+            "Manufacturer#4",
+            "Manufacturer#5"
+          ]
+        },
+        {
+          "name": "p_brand",
+          "type": "string",
+          "vocabulary": [
+            "Brand#11",
+            "Brand#12",
+            "Brand#13",
+            "Brand#14",
+            "Brand#15",
+            "Brand#21",
+            "Brand#22",
+            "Brand#23",
+            "Brand#24",
+            "Brand#25",
+            "Brand#31",
+            "Brand#32",
+            "Brand#33",
+            "Brand#34",
+            "Brand#35",
+            "Brand#41",
+            "Brand#42",
+            "Brand#43",
+            "Brand#44",
+            "Brand#45",
+            "Brand#51",
+            "Brand#52",
+            "Brand#53",
+            "Brand#54",
+            "Brand#55"
+          ]
+        },
+        {
+          "name": "p_type",
+          "type": "string",
+          "vocabulary": [
+            "ECONOMY ANODIZED BRASS",
+            "ECONOMY ANODIZED COPPER",
+            "ECONOMY ANODIZED NICKEL",
+            "ECONOMY ANODIZED STEEL",
+            "ECONOMY ANODIZED TIN",
+            "ECONOMY BRUSHED BRASS",
+            "ECONOMY BRUSHED COPPER",
+            "ECONOMY BRUSHED NICKEL",
+            "ECONOMY BRUSHED STEEL",
+            "ECONOMY BRUSHED TIN",
+            "ECONOMY BURNISHED BRASS",
+            "ECONOMY BURNISHED COPPER",
+            "ECONOMY BURNISHED NICKEL",
+            "ECONOMY BURNISHED STEEL",
+            "ECONOMY BURNISHED TIN",
+            "ECONOMY PLATED BRASS",
+            "ECONOMY PLATED COPPER",
+            "ECONOMY PLATED NICKEL",
+            "ECONOMY PLATED STEEL",
+            "ECONOMY PLATED TIN",
+            "ECONOMY POLISHED BRASS",
+            "ECONOMY POLISHED COPPER",
+            "ECONOMY POLISHED NICKEL",
+            "ECONOMY POLISHED STEEL",
+            "ECONOMY POLISHED TIN",
+            "LARGE ANODIZED BRASS",
+            "LARGE ANODIZED COPPER",
+            "LARGE ANODIZED NICKEL",
+            "LARGE ANODIZED STEEL",
+            "LARGE ANODIZED TIN",
+            "LARGE BRUSHED BRASS",
+            "LARGE BRUSHED COPPER",
+            "LARGE BRUSHED NICKEL",
+            "LARGE BRUSHED STEEL",
+            "LARGE BRUSHED TIN",
+            "LARGE BURNISHED BRASS",
+            "LARGE BURNISHED COPPER",
+            "LARGE BURNISHED NICKEL",
+            "LARGE BURNISHED STEEL",
+            "LARGE BURNISHED TIN",
+            "LARGE PLATED BRASS",
+            "LARGE PLATED COPPER",
+            "LARGE PLATED NICKEL",
+            "LARGE PLATED STEEL",
+            "LARGE PLATED TIN",
+            "LARGE POLISHED BRASS",
+            "LARGE POLISHED COPPER",
+            "LARGE POLISHED NICKEL",
+            "LARGE POLISHED STEEL",
+            "LARGE POLISHED TIN",
+            "MEDIUM ANODIZED BRASS",
+            "MEDIUM ANODIZED COPPER",
+            "MEDIUM ANODIZED NICKEL",
+            "MEDIUM ANODIZED STEEL",
+            "MEDIUM ANODIZED TIN",
+            "MEDIUM BRUSHED BRASS",
+            "MEDIUM BRUSHED COPPER",
+            "MEDIUM BRUSHED NICKEL",
+            "MEDIUM BRUSHED STEEL",
+            "MEDIUM BRUSHED TIN",
+            "MEDIUM BURNISHED BRASS",
+            "MEDIUM BURNISHED COPPER",
+            "MEDIUM BURNISHED NICKEL",
+            "MEDIUM BURNISHED STEEL",
+            "MEDIUM BURNISHED TIN",
+            "MEDIUM PLATED BRASS",
+            "MEDIUM PLATED COPPER",
+            "MEDIUM PLATED NICKEL",
+            "MEDIUM PLATED STEEL",
+            "MEDIUM PLATED TIN",
+            "MEDIUM POLISHED BRASS",
+            "MEDIUM POLISHED COPPER",
+            "MEDIUM POLISHED NICKEL",
+            "MEDIUM POLISHED STEEL",
+            "MEDIUM POLISHED TIN",
+            "PROMO ANODIZED BRASS",
+            "PROMO ANODIZED COPPER",
+            "PROMO ANODIZED NICKEL",
+            "PROMO ANODIZED STEEL",
+            "PROMO ANODIZED TIN",
+            "PROMO BRUSHED BRASS",
+            "PROMO BRUSHED COPPER",
+            "PROMO BRUSHED NICKEL",
+            "PROMO BRUSHED STEEL",
+            "PROMO BRUSHED TIN",
+            "PROMO BURNISHED BRASS",
+            "PROMO BURNISHED COPPER",
+            "PROMO BURNISHED NICKEL",
+            "PROMO BURNISHED STEEL",
+            "PROMO BURNISHED TIN",
+            "PROMO PLATED BRASS",
+            "PROMO PLATED COPPER",
+            "PROMO PLATED NICKEL",
+            "PROMO PLATED STEEL",
+            "PROMO PLATED TIN",
+            "PROMO POLISHED BRASS",
+            "PROMO POLISHED COPPER",
+            "PROMO POLISHED NICKEL",
+            "PROMO POLISHED STEEL",
+            "PROMO POLISHED TIN",
+            "SMALL ANODIZED BRASS",
+            "SMALL ANODIZED COPPER",
+            "SMALL ANODIZED NICKEL",
+            "SMALL ANODIZED STEEL",
+            "SMALL ANODIZED TIN",
+            "SMALL BRUSHED BRASS",
+            "SMALL BRUSHED COPPER",
+            "SMALL BRUSHED NICKEL",
+            "SMALL BRUSHED STEEL",
+            "SMALL BRUSHED TIN",
+            "SMALL BURNISHED BRASS",
+            "SMALL BURNISHED COPPER",
+            "SMALL BURNISHED NICKEL",
+            "SMALL BURNISHED STEEL",
+            "SMALL BURNISHED TIN",
+            "SMALL PLATED BRASS",
+            "SMALL PLATED COPPER",
+            "SMALL PLATED NICKEL",
+            "SMALL PLATED STEEL",
+            "SMALL PLATED TIN",
+            "SMALL POLISHED BRASS",
+            "SMALL POLISHED COPPER",
+            "SMALL POLISHED NICKEL",
+            "SMALL POLISHED STEEL",
+            "SMALL POLISHED TIN",
+            "STANDARD ANODIZED BRASS",
+            "STANDARD ANODIZED COPPER",
+            "STANDARD ANODIZED NICKEL",
+            "STANDARD ANODIZED STEEL",
+            "STANDARD ANODIZED TIN",
+            "STANDARD BRUSHED BRASS",
+            "STANDARD BRUSHED COPPER",
+            "STANDARD BRUSHED NICKEL",
+            "STANDARD BRUSHED STEEL",
+            "STANDARD BRUSHED TIN",
+            "STANDARD BURNISHED BRASS",
+            "STANDARD BURNISHED COPPER",
+            "STANDARD BURNISHED NICKEL",
+            "STANDARD BURNISHED STEEL",
+            "STANDARD BURNISHED TIN",
+            "STANDARD PLATED BRASS",
+            "STANDARD PLATED COPPER",
+            "STANDARD PLATED NICKEL",
+            "STANDARD PLATED STEEL",
+            "STANDARD PLATED TIN",
+            "STANDARD POLISHED BRASS",
+            "STANDARD POLISHED COPPER",
+            "STANDARD POLISHED NICKEL",
+            "STANDARD POLISHED STEEL",
+            "STANDARD POLISHED TIN"
+          ]
+        },
+        {
+          "name": "p_size",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 50
+        },
+        {
+          "name": "p_container",
+          "type": "string",
+          "vocabulary": [
+            "JUMBO BAG",
+            "JUMBO BOX",
+            "JUMBO CAN",
+            "JUMBO CASE",
+            "JUMBO DRUM",
+            "JUMBO JAR",
+            "JUMBO PACK",
+            "JUMBO PKG",
+            "LG BAG",
+            "LG BOX",
+            "LG CAN",
+            "LG CASE",
+            "LG DRUM",
+            "LG JAR",
+            "LG PACK",
+            "LG PKG",
+            "MED BAG",
+            "MED BOX",
+            "MED CAN",
+            "MED CASE",
+            "MED DRUM",
+            "MED JAR",
+            "MED PACK",
+            "MED PKG",
+            "SM BAG",
+            "SM BOX",
+            "SM CAN",
+            "SM CASE",
+            "SM DRUM",
+            "SM JAR",
+            "SM PACK",
+            "SM PKG",
+            "WRAP BAG",
+            "WRAP BOX",
+            "WRAP CAN",
+            "WRAP CASE",
+            "WRAP DRUM",
+            "WRAP JAR",
+            "WRAP PACK",
+            "WRAP PKG"
+          ]
+        },
+        {
+          "name": "p_retailprice",
+          "type": "int64",
+          "domain_min": 90000,
+          "domain_max": 210000
+        },
+        {
+          "name": "p_comment",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "partsupp",
+      "role": "bridge",
+      "path": "raw/partsupp.tbl",
+      "columns": [
+        {
+          "name": "ps_partkey",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 200000
+        },
+        {
+          "name": "ps_suppkey",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 10000
+        },
+        {
+          "name": "ps_availqty",
+          "type": "int32",
+          "domain_min": 1,
+          "domain_max": 9999
+        },
+        {
+          "name": "ps_supplycost",
+          "type": "int64",
+          "domain_min": 100,
+          "domain_max": 100000
+        },
+        {
+          "name": "ps_comment",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "region",
+      "role": "dimension",
+      "path": "raw/region.tbl",
+      "columns": [
+        {
+          "name": "r_regionkey",
+          "type": "int32",
+          "is_primary_key": true,
+          "domain_min": 0,
+          "domain_max": 4
+        },
+        {
+          "name": "r_name",
+          "type": "string",
+          "vocabulary": [
+            "AFRICA",
+            "AMERICA",
+            "ASIA",
+            "EUROPE",
+            "MIDDLE EAST"
+          ]
+        },
+        {
+          "name": "r_comment",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "supplier",
+      "role": "dimension",
+      "path": "raw/supplier.tbl",
+      "columns": [
+        {
+          "name": "s_suppkey",
+          "type": "int32",
+          "is_primary_key": true,
+          "domain_min": 1,
+          "domain_max": 10000
+        },
+        {
+          "name": "s_name",
+          "type": "string"
+        },
+        {
+          "name": "s_address",
+          "type": "string"
+        },
+        {
+          "name": "s_nationkey",
+          "type": "int32",
+          "domain_min": 0,
+          "domain_max": 24
+        },
+        {
+          "name": "s_phone",
+          "type": "string"
+        },
+        {
+          "name": "s_acctbal",
+          "type": "int64",
+          "domain_min": -99999,
+          "domain_max": 999999
+        },
+        {
+          "name": "s_comment",
+          "type": "string"
+        }
+      ]
+    }
+  ]
+}

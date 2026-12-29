@@ -1,0 +1,5 @@
+{
+  "indexes": [
+    {"kind": "hilbert", "table": "lineitem", "ordered_columns": ["l_quantity", "l_discount", "l_shipdate"], "ordered_bin_widths": [2, 1, 1911], "epsilon": 2.0000000001, "delta": 1e-08}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "description": "Panel (c), ORQ and IDX1: about 10 minutes per execution, so one timed run.",
+  "workload": "micro",
+  "dataset": "tpch/sf1",
+  "queries": "../../workloads/micro.sql",
+  "select": "Q12_MAIL",
+  "expected": "../../workloads/micro.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "ORQ", "index": null},
+    {"name": "IDX1", "index": "configs/join_idx1.json"}
+  ],
+  "runs": 1,
+  "warmup": 1,
+  "aggregate": "median",
+  "isolate": true
+}

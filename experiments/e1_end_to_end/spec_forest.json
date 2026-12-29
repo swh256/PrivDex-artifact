@@ -1,0 +1,18 @@
+{
+  "description": "E1, Forest: 10,000 range-count queries, one run each",
+  "workload": "forest",
+  "dataset": "forest",
+  "queries": "../../workloads/forest.sql",
+  "expected": "../../workloads/forest.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "ORQ", "index": null},
+    {"name": "Random", "index": "configs/forest_random_s{seed}.json"},
+    {"name": "SPECIAL", "index": "configs/forest_special.json"},
+    {"name": "PrivDex", "index": {"advisor": "../../tools/advisor/advisor_params.json"}}
+  ],
+  "runs": 1,
+  "warmup": 0,
+  "settle_seconds": 60,
+  "isolate": false
+}

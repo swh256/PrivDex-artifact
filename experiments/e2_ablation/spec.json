@@ -1,0 +1,17 @@
+{
+  "description": "Index structure x index selection on TPC-H@SF1: a new service for each query, one run",
+  "workload": "tpch",
+  "dataset": "tpch/sf1",
+  "queries": "../../workloads/tpch5.sql",
+  "expected": "../../workloads/tpch5.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "SPECIAL+rule", "index": "configs/rule_special_index.json"},
+    {"name": "SPECIAL+advisor", "index": {"advisor": "configs/advisor_special_index.json"}},
+    {"name": "IDX1+rule", "index": "configs/rule_idx1.json"},
+    {"name": "PrivDex", "index": {"advisor": "../../tools/advisor/advisor_params.json"}}
+  ],
+  "runs": 1,
+  "warmup": 0,
+  "isolate": true
+}

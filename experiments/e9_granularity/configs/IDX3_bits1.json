@@ -1,0 +1,6 @@
+{
+  "indexes": [
+    {"kind": "lex_composite", "table": "lineitem", "ordered_columns": ["l_orderkey", "l_receiptdate", "l_shipmode", "l_q12ok"], "ordered_bin_widths": [3000000, 30566, 5, 1], "epsilon": 2.0000000001, "delta": 1e-08},
+    {"kind": "dp_range_tree", "table": "orders", "column": "o_orderkey", "bin_width": 1024, "epsilon": 2.0000000001, "delta": 1e-08}
+  ]
+}

@@ -1,0 +1,10 @@
+# Python packages of the TPC-H generator, the figures and the Python tests. Building the
+# system, its own tests, the experiment harness and the Forest and Census fetchers need
+# none of them and run on Python 3.10 or later.
+#
+# Pinned, so that the figures come out the same. These versions need Python 3.12 or later
+# (tested: 3.12 and 3.13); on an older Python install the packages without versions.
+duckdb==1.5.4       # data/tpch/generate.py, workloads/make_expected.py
+matplotlib==3.11.0  # plot.py of each experiment
+numpy==2.5.1        # plot.py of each experiment
+pytest==9.2.0       # the tests in experiments/ and workloads/

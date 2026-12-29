@@ -1,0 +1,30 @@
+{
+  "privacy": {
+    "epsilon_total": 3.0,
+    "delta_total": 1e-8,
+    "select_fraction": 0.3333333333
+  },
+  "selection": {
+    "sensitivity_margin": 10.0
+  },
+  "candidate": {
+    "n_min": 1024
+  },
+  "cost_model": {
+    "c_pair": 0.4329,
+    "c_row": 1.0,
+    "c_q": 2.889,
+    "c_compact": 4.85
+  },
+  "physical": {
+    "idx1": {
+      "rows_per_bin": 256
+    },
+    "idx2": {
+      "hilbert_bits": 10
+    },
+    "idx6": {
+      "hilbert_bits": 6
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "indexes": [
+    {"kind": "special_index", "table": "person", "column": "race", "rows_per_bin": 256, "epsilon": 3.0, "delta": 1e-08}
+  ]
+}

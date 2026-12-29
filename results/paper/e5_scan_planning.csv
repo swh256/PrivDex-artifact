@@ -1,0 +1,781 @@
+query,index,seed,planner,key_intervals,scans,rows_read
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,DP-Planning,7,4,194227
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,Merge All,7,1,302283
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,Separate,7,7,207877
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,DP-Planning,7,4,193996
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,Merge All,7,1,302229
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,Separate,7,7,207560
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,DP-Planning,7,4,193873
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,Merge All,7,1,302297
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,Separate,7,7,207326
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,DP-Planning,7,4,194063
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,Merge All,7,1,302326
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,Separate,7,7,207531
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,DP-Planning,7,4,193821
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,Merge All,7,1,302235
+Q6,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,Separate,7,7,207213
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,DP-Planning,18,18,263930
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,Merge All,18,1,1324872
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,Separate,18,18,271511
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,DP-Planning,18,18,262383
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,Merge All,18,1,1324626
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,Separate,18,18,270279
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,DP-Planning,18,18,264245
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,Merge All,18,1,1324703
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,Separate,18,18,271954
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,DP-Planning,18,18,265593
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,Merge All,18,1,1324560
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,Separate,18,18,273260
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,DP-Planning,18,18,264722
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,Merge All,18,1,1324799
+Q6,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,Separate,18,18,272486
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,DP-Planning,64,64,605056
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,Merge All,64,1,5594328
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,Separate,64,64,605056
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,DP-Planning,64,64,609469
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,Merge All,64,1,5594476
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,Separate,64,64,609469
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,DP-Planning,64,64,612547
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,Merge All,64,1,5594287
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,Separate,64,64,612547
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,DP-Planning,64,64,612916
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,Merge All,64,1,5594543
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,Separate,64,64,612916
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,DP-Planning,64,64,610691
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,Merge All,64,1,5594474
+Q6,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,Separate,64,64,610691
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,DP-Planning,18,18,265698
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,Merge All,18,1,2501537
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,Separate,18,18,271761
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,DP-Planning,18,18,266660
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,Merge All,18,1,2501331
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,Separate,18,18,272980
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,DP-Planning,18,18,266325
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,Merge All,18,1,2501340
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,Separate,18,18,272483
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,DP-Planning,18,18,264889
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,Merge All,18,1,2501523
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,Separate,18,18,271077
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,DP-Planning,18,18,266156
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,Merge All,18,1,2501467
+Q6,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,Separate,18,18,272389
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,DP-Planning,18,13,245159
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,Merge All,18,1,1089399
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,Separate,18,18,271511
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,DP-Planning,18,13,244414
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,Merge All,18,1,1089153
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,Separate,18,18,270279
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,DP-Planning,18,13,245391
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,Merge All,18,1,1089230
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,Separate,18,18,271954
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,DP-Planning,18,13,246222
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,Merge All,18,1,1089087
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,Separate,18,18,273260
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,DP-Planning,18,13,246200
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,Merge All,18,1,1089326
+Q6,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,Separate,18,18,272486
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,1,DP-Planning,16,16,455871
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,1,Merge All,16,1,5025613
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,1,Separate,16,16,455918
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,2,DP-Planning,16,16,455012
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,2,Merge All,16,1,5025609
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,2,Separate,16,16,455138
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,3,DP-Planning,16,16,455561
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,3,Merge All,16,1,5025621
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,3,Separate,16,16,455717
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,4,DP-Planning,16,16,454976
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,4,Merge All,16,1,5025753
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,4,Separate,16,16,455279
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,5,DP-Planning,16,16,454335
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,5,Merge All,16,1,5025625
+Q6,IDX3 l_orderkey:1500000 l_quantity:13 l_discount:3 l_shipdate:15283 l_receiptdate:15283 l_shipmode:3 l_q12ok:1,5,Separate,16,16,454541
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,DP-Planning,1,1,11644
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,Merge All,1,1,11644
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,Separate,1,1,11644
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,DP-Planning,1,1,11535
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,Merge All,1,1,11535
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,Separate,1,1,11535
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,DP-Planning,1,1,11628
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,Merge All,1,1,11628
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,Separate,1,1,11628
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,DP-Planning,1,1,11600
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,Merge All,1,1,11600
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,Separate,1,1,11600
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,DP-Planning,1,1,11510
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,Merge All,1,1,11510
+S1,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,Separate,1,1,11510
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,DP-Planning,1,1,10831
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,Merge All,1,1,10831
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,Separate,1,1,10831
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,DP-Planning,1,1,10763
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,Merge All,1,1,10763
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,Separate,1,1,10763
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,DP-Planning,1,1,10876
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,Merge All,1,1,10876
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,Separate,1,1,10876
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,DP-Planning,1,1,10984
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,Merge All,1,1,10984
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,Separate,1,1,10984
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,DP-Planning,1,1,10703
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,Merge All,1,1,10703
+S1,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,Separate,1,1,10703
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,DP-Planning,8,8,64105
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,Merge All,8,1,5259072
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,Separate,8,8,64105
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,DP-Planning,8,8,64483
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,Merge All,8,1,5259046
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,Separate,8,8,64483
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,DP-Planning,8,8,65264
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,Merge All,8,1,5259072
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,Separate,8,8,65264
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,DP-Planning,8,8,65345
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,Merge All,8,1,5259267
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,Separate,8,8,65345
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,DP-Planning,8,8,64952
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,Merge All,8,1,5259003
+S1,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,Separate,8,8,64952
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,DP-Planning,1,1,10786
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,Merge All,1,1,10786
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,Separate,1,1,10786
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,DP-Planning,1,1,10863
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,Merge All,1,1,10863
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,Separate,1,1,10863
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,DP-Planning,1,1,10772
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,Merge All,1,1,10772
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,Separate,1,1,10772
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,DP-Planning,1,1,10755
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,Merge All,1,1,10755
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,Separate,1,1,10755
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,DP-Planning,1,1,10834
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,Merge All,1,1,10834
+S1,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,Separate,1,1,10834
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,DP-Planning,1,1,11336
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,Merge All,1,1,11336
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,Separate,1,1,11336
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,DP-Planning,1,1,11376
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,Merge All,1,1,11376
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,Separate,1,1,11376
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,DP-Planning,1,1,11347
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,Merge All,1,1,11347
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,Separate,1,1,11347
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,DP-Planning,1,1,11213
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,Merge All,1,1,11213
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,Separate,1,1,11213
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,DP-Planning,1,1,11480
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,Merge All,1,1,11480
+S1,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,Separate,1,1,11480
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,DP-Planning,98,68,799018
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,Merge All,98,1,5736927
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,Separate,98,98,918833
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,DP-Planning,98,68,798138
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,Merge All,98,1,5736965
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,Separate,98,98,918136
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,DP-Planning,98,68,800340
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,Merge All,98,1,5736918
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,Separate,98,98,920766
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,DP-Planning,98,68,797444
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,Merge All,98,1,5736851
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,Separate,98,98,916707
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,DP-Planning,98,68,799697
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,Merge All,98,1,5736903
+S2,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,Separate,98,98,919993
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,DP-Planning,13,10,531743
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,Merge All,13,1,543674
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,Separate,13,13,534087
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,DP-Planning,13,11,530770
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,Merge All,13,1,543485
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,Separate,13,13,532607
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,DP-Planning,13,10,531482
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,Merge All,13,1,543677
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,Separate,13,13,533792
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,DP-Planning,13,10,532699
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,Merge All,13,1,543751
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,Separate,13,13,535068
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,DP-Planning,13,11,530750
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,Merge All,13,1,543538
+S2,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,Separate,13,13,532683
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,DP-Planning,56,56,1208189
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,Merge All,56,1,5902924
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,Separate,56,56,1208189
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,DP-Planning,56,56,1212604
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,Merge All,56,1,5902939
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,Separate,56,56,1212604
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,DP-Planning,56,56,1214887
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,Merge All,56,1,5902660
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,Separate,56,56,1214887
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,DP-Planning,56,56,1214667
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,Merge All,56,1,5903047
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,Separate,56,56,1214667
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,DP-Planning,56,56,1213248
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,Merge All,56,1,5902819
+S2,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,Separate,56,56,1213248
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,DP-Planning,13,13,538430
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,Merge All,13,1,5651623
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,Separate,13,13,538430
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,DP-Planning,13,13,539395
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,Merge All,13,1,5651567
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,Separate,13,13,539395
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,DP-Planning,13,13,539769
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,Merge All,13,1,5651537
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,Separate,13,13,539769
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,DP-Planning,13,13,539175
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,Merge All,13,1,5651731
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,Separate,13,13,539175
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,DP-Planning,13,13,539315
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,Merge All,13,1,5651525
+S2,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,Separate,13,13,539315
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,DP-Planning,182,96,1093429
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,Merge All,182,1,5201750
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,Separate,182,182,1669534
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,DP-Planning,182,96,1102512
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,Merge All,182,1,5201751
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,Separate,182,182,1688394
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,DP-Planning,182,96,1104112
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,Merge All,182,1,5201487
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,Separate,182,182,1694346
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,DP-Planning,182,96,1107743
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,Merge All,182,1,5201780
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,Separate,182,182,1696084
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,DP-Planning,182,96,1105030
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,Merge All,182,1,5201732
+S2,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,Separate,182,182,1689680
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,DP-Planning,53,33,1974672
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,Merge All,53,1,5770344
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,1,Separate,53,53,2074383
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,DP-Planning,53,33,1975331
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,Merge All,53,1,5770345
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,2,Separate,53,53,2075042
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,DP-Planning,53,33,1976582
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,Merge All,53,1,5770339
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,3,Separate,53,53,2078012
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,DP-Planning,53,33,1974382
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,Merge All,53,1,5770306
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,4,Separate,53,53,2074382
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,DP-Planning,53,33,1975942
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,Merge All,53,1,5770305
+S3,IDX2 l_quantity:4 l_discount:1 l_shipdate:3821,5,Separate,53,53,2077029
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,DP-Planning,70,70,2196277
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,Merge All,70,1,3697531
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,1,Separate,70,70,2232067
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,DP-Planning,70,70,2197083
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,Merge All,70,1,3697458
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,2,Separate,70,70,2233376
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,DP-Planning,70,70,2200951
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,Merge All,70,1,3697499
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,3,Separate,70,70,2238519
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,DP-Planning,70,70,2202329
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,Merge All,70,1,3697613
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,4,Separate,70,70,2237966
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,DP-Planning,70,70,2200985
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,Merge All,70,1,3697911
+S3,IDX3 l_discount:1 l_quantity:4 l_shipdate:3821,5,Separate,70,70,2236302
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,DP-Planning,192,188,3290302
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,Merge All,192,1,5850203
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,1,Separate,192,192,3292400
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,DP-Planning,192,185,3305202
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,Merge All,192,1,5850214
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,2,Separate,192,192,3308967
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,DP-Planning,192,184,3311726
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,Merge All,192,1,5850253
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,3,Separate,192,192,3315701
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,DP-Planning,192,184,3310764
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,Merge All,192,1,5850302
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,4,Separate,192,192,3315380
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,DP-Planning,192,184,3306773
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,Merge All,192,1,5850184
+S3,IDX3 l_orderkey:750000 l_quantity:7 l_discount:2 l_shipdate:7642,5,Separate,192,192,3311266
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,DP-Planning,70,70,2199803
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,Merge All,70,1,4613295
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,1,Separate,70,70,2232727
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,DP-Planning,70,70,2202795
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,Merge All,70,1,4613367
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,2,Separate,70,70,2235202
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,DP-Planning,70,70,2206486
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,Merge All,70,1,4613399
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,3,Separate,70,70,2240099
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,DP-Planning,70,70,2205469
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,Merge All,70,1,4613419
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,4,Separate,70,70,2237280
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,DP-Planning,70,70,2204490
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,Merge All,70,1,4613593
+S3,IDX3 l_quantity:4 l_discount:1 l_shipdate:3821,5,Separate,70,70,2236041
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,DP-Planning,90,53,2108698
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,Merge All,90,1,3441234
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,1,Separate,90,90,2298086
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,DP-Planning,90,53,2111924
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,Merge All,90,1,3441460
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,2,Separate,90,90,2301818
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,DP-Planning,90,53,2114684
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,Merge All,90,1,3441376
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,3,Separate,90,90,2307479
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,DP-Planning,90,53,2115042
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,Merge All,90,1,3441543
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,4,Separate,90,90,2307018
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,DP-Planning,90,53,2114050
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,Merge All,90,1,3441473
+S3,IDX3 l_shipdate:3821 l_quantity:4 l_discount:1,5,Separate,90,90,2304833
+S4,IDX2 l_shipdate:956 l_receiptdate:956,1,DP-Planning,1,1,420637
+S4,IDX2 l_shipdate:956 l_receiptdate:956,1,Merge All,1,1,420637
+S4,IDX2 l_shipdate:956 l_receiptdate:956,1,Separate,1,1,420637
+S4,IDX2 l_shipdate:956 l_receiptdate:956,2,DP-Planning,1,1,420544
+S4,IDX2 l_shipdate:956 l_receiptdate:956,2,Merge All,1,1,420544
+S4,IDX2 l_shipdate:956 l_receiptdate:956,2,Separate,1,1,420544
+S4,IDX2 l_shipdate:956 l_receiptdate:956,3,DP-Planning,1,1,420515
+S4,IDX2 l_shipdate:956 l_receiptdate:956,3,Merge All,1,1,420515
+S4,IDX2 l_shipdate:956 l_receiptdate:956,3,Separate,1,1,420515
+S4,IDX2 l_shipdate:956 l_receiptdate:956,4,DP-Planning,1,1,420643
+S4,IDX2 l_shipdate:956 l_receiptdate:956,4,Merge All,1,1,420643
+S4,IDX2 l_shipdate:956 l_receiptdate:956,4,Separate,1,1,420643
+S4,IDX2 l_shipdate:956 l_receiptdate:956,5,DP-Planning,1,1,420594
+S4,IDX2 l_shipdate:956 l_receiptdate:956,5,Merge All,1,1,420594
+S4,IDX2 l_shipdate:956 l_receiptdate:956,5,Separate,1,1,420594
+S4,IDX2 l_shipdate:478 l_receiptdate:478,1,DP-Planning,2,2,125520
+S4,IDX2 l_shipdate:478 l_receiptdate:478,1,Merge All,2,1,421547
+S4,IDX2 l_shipdate:478 l_receiptdate:478,1,Separate,2,2,125520
+S4,IDX2 l_shipdate:478 l_receiptdate:478,2,DP-Planning,2,2,125532
+S4,IDX2 l_shipdate:478 l_receiptdate:478,2,Merge All,2,1,421542
+S4,IDX2 l_shipdate:478 l_receiptdate:478,2,Separate,2,2,125532
+S4,IDX2 l_shipdate:478 l_receiptdate:478,3,DP-Planning,2,2,125725
+S4,IDX2 l_shipdate:478 l_receiptdate:478,3,Merge All,2,1,421692
+S4,IDX2 l_shipdate:478 l_receiptdate:478,3,Separate,2,2,125725
+S4,IDX2 l_shipdate:478 l_receiptdate:478,4,DP-Planning,2,2,125596
+S4,IDX2 l_shipdate:478 l_receiptdate:478,4,Merge All,2,1,421580
+S4,IDX2 l_shipdate:478 l_receiptdate:478,4,Separate,2,2,125596
+S4,IDX2 l_shipdate:478 l_receiptdate:478,5,DP-Planning,2,2,125516
+S4,IDX2 l_shipdate:478 l_receiptdate:478,5,Merge All,2,1,421543
+S4,IDX2 l_shipdate:478 l_receiptdate:478,5,Separate,2,2,125516
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,1,DP-Planning,16,16,499241
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,1,Merge All,16,1,5658569
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,1,Separate,16,16,530193
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,2,DP-Planning,16,16,500922
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,2,Merge All,16,1,5658640
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,2,Separate,16,16,532126
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,3,DP-Planning,16,16,501242
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,3,Merge All,16,1,5658632
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,3,Separate,16,16,532526
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,4,DP-Planning,16,16,500619
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,4,Merge All,16,1,5658668
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,4,Separate,16,16,531466
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,5,DP-Planning,16,16,500877
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,5,Merge All,16,1,5658601
+S4,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,5,Separate,16,16,532502
+S4,IDX3 l_receiptdate:956 l_shipdate:956,1,DP-Planning,1,1,423596
+S4,IDX3 l_receiptdate:956 l_shipdate:956,1,Merge All,1,1,423596
+S4,IDX3 l_receiptdate:956 l_shipdate:956,1,Separate,1,1,423596
+S4,IDX3 l_receiptdate:956 l_shipdate:956,2,DP-Planning,1,1,423541
+S4,IDX3 l_receiptdate:956 l_shipdate:956,2,Merge All,1,1,423541
+S4,IDX3 l_receiptdate:956 l_shipdate:956,2,Separate,1,1,423541
+S4,IDX3 l_receiptdate:956 l_shipdate:956,3,DP-Planning,1,1,423581
+S4,IDX3 l_receiptdate:956 l_shipdate:956,3,Merge All,1,1,423581
+S4,IDX3 l_receiptdate:956 l_shipdate:956,3,Separate,1,1,423581
+S4,IDX3 l_receiptdate:956 l_shipdate:956,4,DP-Planning,1,1,423781
+S4,IDX3 l_receiptdate:956 l_shipdate:956,4,Merge All,1,1,423781
+S4,IDX3 l_receiptdate:956 l_shipdate:956,4,Separate,1,1,423781
+S4,IDX3 l_receiptdate:956 l_shipdate:956,5,DP-Planning,1,1,423488
+S4,IDX3 l_receiptdate:956 l_shipdate:956,5,Merge All,1,1,423488
+S4,IDX3 l_receiptdate:956 l_shipdate:956,5,Separate,1,1,423488
+S4,IDX3 l_receiptdate:478 l_shipdate:478,1,DP-Planning,2,1,125688
+S4,IDX3 l_receiptdate:478 l_shipdate:478,1,Merge All,2,1,125688
+S4,IDX3 l_receiptdate:478 l_shipdate:478,1,Separate,2,2,139052
+S4,IDX3 l_receiptdate:478 l_shipdate:478,2,DP-Planning,2,1,125735
+S4,IDX3 l_receiptdate:478 l_shipdate:478,2,Merge All,2,1,125735
+S4,IDX3 l_receiptdate:478 l_shipdate:478,2,Separate,2,2,139039
+S4,IDX3 l_receiptdate:478 l_shipdate:478,3,DP-Planning,2,1,125872
+S4,IDX3 l_receiptdate:478 l_shipdate:478,3,Merge All,2,1,125872
+S4,IDX3 l_receiptdate:478 l_shipdate:478,3,Separate,2,2,139236
+S4,IDX3 l_receiptdate:478 l_shipdate:478,4,DP-Planning,2,1,125847
+S4,IDX3 l_receiptdate:478 l_shipdate:478,4,Merge All,2,1,125847
+S4,IDX3 l_receiptdate:478 l_shipdate:478,4,Separate,2,2,139277
+S4,IDX3 l_receiptdate:478 l_shipdate:478,5,DP-Planning,2,1,125502
+S4,IDX3 l_receiptdate:478 l_shipdate:478,5,Merge All,2,1,125502
+S4,IDX3 l_receiptdate:478 l_shipdate:478,5,Separate,2,2,138941
+S4,IDX3 l_shipdate:956 l_receiptdate:956,1,DP-Planning,1,1,423596
+S4,IDX3 l_shipdate:956 l_receiptdate:956,1,Merge All,1,1,423596
+S4,IDX3 l_shipdate:956 l_receiptdate:956,1,Separate,1,1,423596
+S4,IDX3 l_shipdate:956 l_receiptdate:956,2,DP-Planning,1,1,423541
+S4,IDX3 l_shipdate:956 l_receiptdate:956,2,Merge All,1,1,423541
+S4,IDX3 l_shipdate:956 l_receiptdate:956,2,Separate,1,1,423541
+S4,IDX3 l_shipdate:956 l_receiptdate:956,3,DP-Planning,1,1,423581
+S4,IDX3 l_shipdate:956 l_receiptdate:956,3,Merge All,1,1,423581
+S4,IDX3 l_shipdate:956 l_receiptdate:956,3,Separate,1,1,423581
+S4,IDX3 l_shipdate:956 l_receiptdate:956,4,DP-Planning,1,1,423781
+S4,IDX3 l_shipdate:956 l_receiptdate:956,4,Merge All,1,1,423781
+S4,IDX3 l_shipdate:956 l_receiptdate:956,4,Separate,1,1,423781
+S4,IDX3 l_shipdate:956 l_receiptdate:956,5,DP-Planning,1,1,423488
+S4,IDX3 l_shipdate:956 l_receiptdate:956,5,Merge All,1,1,423488
+S4,IDX3 l_shipdate:956 l_receiptdate:956,5,Separate,1,1,423488
+S4,IDX3 l_shipdate:478 l_receiptdate:478,1,DP-Planning,1,1,122096
+S4,IDX3 l_shipdate:478 l_receiptdate:478,1,Merge All,1,1,122096
+S4,IDX3 l_shipdate:478 l_receiptdate:478,1,Separate,1,1,122096
+S4,IDX3 l_shipdate:478 l_receiptdate:478,2,DP-Planning,1,1,121790
+S4,IDX3 l_shipdate:478 l_receiptdate:478,2,Merge All,1,1,121790
+S4,IDX3 l_shipdate:478 l_receiptdate:478,2,Separate,1,1,121790
+S4,IDX3 l_shipdate:478 l_receiptdate:478,3,DP-Planning,1,1,122183
+S4,IDX3 l_shipdate:478 l_receiptdate:478,3,Merge All,1,1,122183
+S4,IDX3 l_shipdate:478 l_receiptdate:478,3,Separate,1,1,122183
+S4,IDX3 l_shipdate:478 l_receiptdate:478,4,DP-Planning,1,1,122169
+S4,IDX3 l_shipdate:478 l_receiptdate:478,4,Merge All,1,1,122169
+S4,IDX3 l_shipdate:478 l_receiptdate:478,4,Separate,1,1,122169
+S4,IDX3 l_shipdate:478 l_receiptdate:478,5,DP-Planning,1,1,121902
+S4,IDX3 l_shipdate:478 l_receiptdate:478,5,Merge All,1,1,121902
+S4,IDX3 l_shipdate:478 l_receiptdate:478,5,Separate,1,1,121902
+S5,IDX2 l_shipdate:956 l_receiptdate:956,1,DP-Planning,12,4,1033596
+S5,IDX2 l_shipdate:956 l_receiptdate:956,1,Merge All,12,1,3506153
+S5,IDX2 l_shipdate:956 l_receiptdate:956,1,Separate,12,12,1075006
+S5,IDX2 l_shipdate:956 l_receiptdate:956,2,DP-Planning,12,4,1033438
+S5,IDX2 l_shipdate:956 l_receiptdate:956,2,Merge All,12,1,3506143
+S5,IDX2 l_shipdate:956 l_receiptdate:956,2,Separate,12,12,1075087
+S5,IDX2 l_shipdate:956 l_receiptdate:956,3,DP-Planning,12,4,1033566
+S5,IDX2 l_shipdate:956 l_receiptdate:956,3,Merge All,12,1,3506040
+S5,IDX2 l_shipdate:956 l_receiptdate:956,3,Separate,12,12,1076105
+S5,IDX2 l_shipdate:956 l_receiptdate:956,4,DP-Planning,12,4,1033383
+S5,IDX2 l_shipdate:956 l_receiptdate:956,4,Merge All,12,1,3506171
+S5,IDX2 l_shipdate:956 l_receiptdate:956,4,Separate,12,12,1074640
+S5,IDX2 l_shipdate:956 l_receiptdate:956,5,DP-Planning,12,4,1033597
+S5,IDX2 l_shipdate:956 l_receiptdate:956,5,Merge All,12,1,3506100
+S5,IDX2 l_shipdate:956 l_receiptdate:956,5,Separate,12,12,1075225
+S5,IDX2 l_shipdate:478 l_receiptdate:478,1,DP-Planning,12,4,1034756
+S5,IDX2 l_shipdate:478 l_receiptdate:478,1,Merge All,12,1,3506565
+S5,IDX2 l_shipdate:478 l_receiptdate:478,1,Separate,12,12,1083401
+S5,IDX2 l_shipdate:478 l_receiptdate:478,2,DP-Planning,12,4,1034868
+S5,IDX2 l_shipdate:478 l_receiptdate:478,2,Merge All,12,1,3506557
+S5,IDX2 l_shipdate:478 l_receiptdate:478,2,Separate,12,12,1083600
+S5,IDX2 l_shipdate:478 l_receiptdate:478,3,DP-Planning,12,4,1035036
+S5,IDX2 l_shipdate:478 l_receiptdate:478,3,Merge All,12,1,3506644
+S5,IDX2 l_shipdate:478 l_receiptdate:478,3,Separate,12,12,1083966
+S5,IDX2 l_shipdate:478 l_receiptdate:478,4,DP-Planning,12,4,1034900
+S5,IDX2 l_shipdate:478 l_receiptdate:478,4,Merge All,12,1,3506643
+S5,IDX2 l_shipdate:478 l_receiptdate:478,4,Separate,12,12,1083338
+S5,IDX2 l_shipdate:478 l_receiptdate:478,5,DP-Planning,12,4,1034888
+S5,IDX2 l_shipdate:478 l_receiptdate:478,5,Merge All,12,1,3506525
+S5,IDX2 l_shipdate:478 l_receiptdate:478,5,Separate,12,12,1083240
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,1,DP-Planning,64,16,1881738
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,1,Merge All,64,1,5744571
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,1,Separate,64,64,2249248
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,2,DP-Planning,64,16,1883082
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,2,Merge All,64,1,5744686
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,2,Separate,64,64,2255722
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,3,DP-Planning,64,16,1882557
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,3,Merge All,64,1,5744369
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,3,Separate,64,64,2255764
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,4,DP-Planning,64,16,1883383
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,4,Merge All,64,1,5744731
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,4,Separate,64,64,2256015
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,5,DP-Planning,64,16,1882600
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,5,Merge All,64,1,5744501
+S5,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,5,Separate,64,64,2256472
+S5,IDX3 l_receiptdate:956 l_shipdate:956,1,DP-Planning,11,1,1033703
+S5,IDX3 l_receiptdate:956 l_shipdate:956,1,Merge All,11,1,1033703
+S5,IDX3 l_receiptdate:956 l_shipdate:956,1,Separate,11,11,1101129
+S5,IDX3 l_receiptdate:956 l_shipdate:956,2,DP-Planning,11,1,1033708
+S5,IDX3 l_receiptdate:956 l_shipdate:956,2,Merge All,11,1,1033708
+S5,IDX3 l_receiptdate:956 l_shipdate:956,2,Separate,11,11,1102011
+S5,IDX3 l_receiptdate:956 l_shipdate:956,3,DP-Planning,11,1,1033804
+S5,IDX3 l_receiptdate:956 l_shipdate:956,3,Merge All,11,1,1033804
+S5,IDX3 l_receiptdate:956 l_shipdate:956,3,Separate,11,11,1103546
+S5,IDX3 l_receiptdate:956 l_shipdate:956,4,DP-Planning,11,1,1033725
+S5,IDX3 l_receiptdate:956 l_shipdate:956,4,Merge All,11,1,1033725
+S5,IDX3 l_receiptdate:956 l_shipdate:956,4,Separate,11,11,1103095
+S5,IDX3 l_receiptdate:956 l_shipdate:956,5,DP-Planning,11,1,1033728
+S5,IDX3 l_receiptdate:956 l_shipdate:956,5,Merge All,11,1,1033728
+S5,IDX3 l_receiptdate:956 l_shipdate:956,5,Separate,11,11,1102015
+S5,IDX3 l_receiptdate:478 l_shipdate:478,1,DP-Planning,22,1,1036001
+S5,IDX3 l_receiptdate:478 l_shipdate:478,1,Merge All,22,1,1036001
+S5,IDX3 l_receiptdate:478 l_shipdate:478,1,Separate,22,22,1221109
+S5,IDX3 l_receiptdate:478 l_shipdate:478,2,DP-Planning,22,1,1035702
+S5,IDX3 l_receiptdate:478 l_shipdate:478,2,Merge All,22,1,1035702
+S5,IDX3 l_receiptdate:478 l_shipdate:478,2,Separate,22,22,1218304
+S5,IDX3 l_receiptdate:478 l_shipdate:478,3,DP-Planning,22,1,1035812
+S5,IDX3 l_receiptdate:478 l_shipdate:478,3,Merge All,22,1,1035812
+S5,IDX3 l_receiptdate:478 l_shipdate:478,3,Separate,22,22,1219072
+S5,IDX3 l_receiptdate:478 l_shipdate:478,4,DP-Planning,22,1,1036177
+S5,IDX3 l_receiptdate:478 l_shipdate:478,4,Merge All,22,1,1036177
+S5,IDX3 l_receiptdate:478 l_shipdate:478,4,Separate,22,22,1219314
+S5,IDX3 l_receiptdate:478 l_shipdate:478,5,DP-Planning,22,1,1035740
+S5,IDX3 l_receiptdate:478 l_shipdate:478,5,Merge All,22,1,1035740
+S5,IDX3 l_receiptdate:478 l_shipdate:478,5,Separate,22,22,1216143
+S5,IDX3 l_shipdate:956 l_receiptdate:956,1,DP-Planning,11,1,1033703
+S5,IDX3 l_shipdate:956 l_receiptdate:956,1,Merge All,11,1,1033703
+S5,IDX3 l_shipdate:956 l_receiptdate:956,1,Separate,11,11,1101129
+S5,IDX3 l_shipdate:956 l_receiptdate:956,2,DP-Planning,11,1,1033708
+S5,IDX3 l_shipdate:956 l_receiptdate:956,2,Merge All,11,1,1033708
+S5,IDX3 l_shipdate:956 l_receiptdate:956,2,Separate,11,11,1102011
+S5,IDX3 l_shipdate:956 l_receiptdate:956,3,DP-Planning,11,1,1033804
+S5,IDX3 l_shipdate:956 l_receiptdate:956,3,Merge All,11,1,1033804
+S5,IDX3 l_shipdate:956 l_receiptdate:956,3,Separate,11,11,1103546
+S5,IDX3 l_shipdate:956 l_receiptdate:956,4,DP-Planning,11,1,1033725
+S5,IDX3 l_shipdate:956 l_receiptdate:956,4,Merge All,11,1,1033725
+S5,IDX3 l_shipdate:956 l_receiptdate:956,4,Separate,11,11,1103095
+S5,IDX3 l_shipdate:956 l_receiptdate:956,5,DP-Planning,11,1,1033728
+S5,IDX3 l_shipdate:956 l_receiptdate:956,5,Merge All,11,1,1033728
+S5,IDX3 l_shipdate:956 l_receiptdate:956,5,Separate,11,11,1102015
+S5,IDX3 l_shipdate:478 l_receiptdate:478,1,DP-Planning,22,1,1036001
+S5,IDX3 l_shipdate:478 l_receiptdate:478,1,Merge All,22,1,1036001
+S5,IDX3 l_shipdate:478 l_receiptdate:478,1,Separate,22,22,1221109
+S5,IDX3 l_shipdate:478 l_receiptdate:478,2,DP-Planning,22,1,1035702
+S5,IDX3 l_shipdate:478 l_receiptdate:478,2,Merge All,22,1,1035702
+S5,IDX3 l_shipdate:478 l_receiptdate:478,2,Separate,22,22,1218304
+S5,IDX3 l_shipdate:478 l_receiptdate:478,3,DP-Planning,22,1,1035812
+S5,IDX3 l_shipdate:478 l_receiptdate:478,3,Merge All,22,1,1035812
+S5,IDX3 l_shipdate:478 l_receiptdate:478,3,Separate,22,22,1219072
+S5,IDX3 l_shipdate:478 l_receiptdate:478,4,DP-Planning,22,1,1036177
+S5,IDX3 l_shipdate:478 l_receiptdate:478,4,Merge All,22,1,1036177
+S5,IDX3 l_shipdate:478 l_receiptdate:478,4,Separate,22,22,1219314
+S5,IDX3 l_shipdate:478 l_receiptdate:478,5,DP-Planning,22,1,1035740
+S5,IDX3 l_shipdate:478 l_receiptdate:478,5,Merge All,22,1,1035740
+S5,IDX3 l_shipdate:478 l_receiptdate:478,5,Separate,22,22,1216143
+S6,IDX2 l_shipdate:956 l_receiptdate:956,1,DP-Planning,1,1,420637
+S6,IDX2 l_shipdate:956 l_receiptdate:956,1,Merge All,1,1,420637
+S6,IDX2 l_shipdate:956 l_receiptdate:956,1,Separate,1,1,420637
+S6,IDX2 l_shipdate:956 l_receiptdate:956,2,DP-Planning,1,1,420544
+S6,IDX2 l_shipdate:956 l_receiptdate:956,2,Merge All,1,1,420544
+S6,IDX2 l_shipdate:956 l_receiptdate:956,2,Separate,1,1,420544
+S6,IDX2 l_shipdate:956 l_receiptdate:956,3,DP-Planning,1,1,420515
+S6,IDX2 l_shipdate:956 l_receiptdate:956,3,Merge All,1,1,420515
+S6,IDX2 l_shipdate:956 l_receiptdate:956,3,Separate,1,1,420515
+S6,IDX2 l_shipdate:956 l_receiptdate:956,4,DP-Planning,1,1,420643
+S6,IDX2 l_shipdate:956 l_receiptdate:956,4,Merge All,1,1,420643
+S6,IDX2 l_shipdate:956 l_receiptdate:956,4,Separate,1,1,420643
+S6,IDX2 l_shipdate:956 l_receiptdate:956,5,DP-Planning,1,1,420594
+S6,IDX2 l_shipdate:956 l_receiptdate:956,5,Merge All,1,1,420594
+S6,IDX2 l_shipdate:956 l_receiptdate:956,5,Separate,1,1,420594
+S6,IDX2 l_shipdate:478 l_receiptdate:478,1,DP-Planning,1,1,45707
+S6,IDX2 l_shipdate:478 l_receiptdate:478,1,Merge All,1,1,45707
+S6,IDX2 l_shipdate:478 l_receiptdate:478,1,Separate,1,1,45707
+S6,IDX2 l_shipdate:478 l_receiptdate:478,2,DP-Planning,1,1,45746
+S6,IDX2 l_shipdate:478 l_receiptdate:478,2,Merge All,1,1,45746
+S6,IDX2 l_shipdate:478 l_receiptdate:478,2,Separate,1,1,45746
+S6,IDX2 l_shipdate:478 l_receiptdate:478,3,DP-Planning,1,1,45803
+S6,IDX2 l_shipdate:478 l_receiptdate:478,3,Merge All,1,1,45803
+S6,IDX2 l_shipdate:478 l_receiptdate:478,3,Separate,1,1,45803
+S6,IDX2 l_shipdate:478 l_receiptdate:478,4,DP-Planning,1,1,45765
+S6,IDX2 l_shipdate:478 l_receiptdate:478,4,Merge All,1,1,45765
+S6,IDX2 l_shipdate:478 l_receiptdate:478,4,Separate,1,1,45765
+S6,IDX2 l_shipdate:478 l_receiptdate:478,5,DP-Planning,1,1,45696
+S6,IDX2 l_shipdate:478 l_receiptdate:478,5,Merge All,1,1,45696
+S6,IDX2 l_shipdate:478 l_receiptdate:478,5,Separate,1,1,45696
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,1,DP-Planning,16,16,499241
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,1,Merge All,16,1,5658569
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,1,Separate,16,16,530193
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,2,DP-Planning,16,16,500922
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,2,Merge All,16,1,5658640
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,2,Separate,16,16,532126
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,3,DP-Planning,16,16,501242
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,3,Merge All,16,1,5658632
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,3,Separate,16,16,532526
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,4,DP-Planning,16,16,500619
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,4,Merge All,16,1,5658668
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,4,Separate,16,16,531466
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,5,DP-Planning,16,16,500877
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,5,Merge All,16,1,5658601
+S6,IDX3 l_orderkey:375000 l_shipdate:3821 l_receiptdate:3821,5,Separate,16,16,532502
+S6,IDX3 l_receiptdate:956 l_shipdate:956,1,DP-Planning,1,1,423596
+S6,IDX3 l_receiptdate:956 l_shipdate:956,1,Merge All,1,1,423596
+S6,IDX3 l_receiptdate:956 l_shipdate:956,1,Separate,1,1,423596
+S6,IDX3 l_receiptdate:956 l_shipdate:956,2,DP-Planning,1,1,423541
+S6,IDX3 l_receiptdate:956 l_shipdate:956,2,Merge All,1,1,423541
+S6,IDX3 l_receiptdate:956 l_shipdate:956,2,Separate,1,1,423541
+S6,IDX3 l_receiptdate:956 l_shipdate:956,3,DP-Planning,1,1,423581
+S6,IDX3 l_receiptdate:956 l_shipdate:956,3,Merge All,1,1,423581
+S6,IDX3 l_receiptdate:956 l_shipdate:956,3,Separate,1,1,423581
+S6,IDX3 l_receiptdate:956 l_shipdate:956,4,DP-Planning,1,1,423781
+S6,IDX3 l_receiptdate:956 l_shipdate:956,4,Merge All,1,1,423781
+S6,IDX3 l_receiptdate:956 l_shipdate:956,4,Separate,1,1,423781
+S6,IDX3 l_receiptdate:956 l_shipdate:956,5,DP-Planning,1,1,423488
+S6,IDX3 l_receiptdate:956 l_shipdate:956,5,Merge All,1,1,423488
+S6,IDX3 l_receiptdate:956 l_shipdate:956,5,Separate,1,1,423488
+S6,IDX3 l_receiptdate:478 l_shipdate:478,1,DP-Planning,1,1,52582
+S6,IDX3 l_receiptdate:478 l_shipdate:478,1,Merge All,1,1,52582
+S6,IDX3 l_receiptdate:478 l_shipdate:478,1,Separate,1,1,52582
+S6,IDX3 l_receiptdate:478 l_shipdate:478,2,DP-Planning,1,1,52745
+S6,IDX3 l_receiptdate:478 l_shipdate:478,2,Merge All,1,1,52745
+S6,IDX3 l_receiptdate:478 l_shipdate:478,2,Separate,1,1,52745
+S6,IDX3 l_receiptdate:478 l_shipdate:478,3,DP-Planning,1,1,52691
+S6,IDX3 l_receiptdate:478 l_shipdate:478,3,Merge All,1,1,52691
+S6,IDX3 l_receiptdate:478 l_shipdate:478,3,Separate,1,1,52691
+S6,IDX3 l_receiptdate:478 l_shipdate:478,4,DP-Planning,1,1,52632
+S6,IDX3 l_receiptdate:478 l_shipdate:478,4,Merge All,1,1,52632
+S6,IDX3 l_receiptdate:478 l_shipdate:478,4,Separate,1,1,52632
+S6,IDX3 l_receiptdate:478 l_shipdate:478,5,DP-Planning,1,1,52657
+S6,IDX3 l_receiptdate:478 l_shipdate:478,5,Merge All,1,1,52657
+S6,IDX3 l_receiptdate:478 l_shipdate:478,5,Separate,1,1,52657
+S6,IDX3 l_shipdate:956 l_receiptdate:956,1,DP-Planning,1,1,423596
+S6,IDX3 l_shipdate:956 l_receiptdate:956,1,Merge All,1,1,423596
+S6,IDX3 l_shipdate:956 l_receiptdate:956,1,Separate,1,1,423596
+S6,IDX3 l_shipdate:956 l_receiptdate:956,2,DP-Planning,1,1,423541
+S6,IDX3 l_shipdate:956 l_receiptdate:956,2,Merge All,1,1,423541
+S6,IDX3 l_shipdate:956 l_receiptdate:956,2,Separate,1,1,423541
+S6,IDX3 l_shipdate:956 l_receiptdate:956,3,DP-Planning,1,1,423581
+S6,IDX3 l_shipdate:956 l_receiptdate:956,3,Merge All,1,1,423581
+S6,IDX3 l_shipdate:956 l_receiptdate:956,3,Separate,1,1,423581
+S6,IDX3 l_shipdate:956 l_receiptdate:956,4,DP-Planning,1,1,423781
+S6,IDX3 l_shipdate:956 l_receiptdate:956,4,Merge All,1,1,423781
+S6,IDX3 l_shipdate:956 l_receiptdate:956,4,Separate,1,1,423781
+S6,IDX3 l_shipdate:956 l_receiptdate:956,5,DP-Planning,1,1,423488
+S6,IDX3 l_shipdate:956 l_receiptdate:956,5,Merge All,1,1,423488
+S6,IDX3 l_shipdate:956 l_receiptdate:956,5,Separate,1,1,423488
+S6,IDX3 l_shipdate:478 l_receiptdate:478,1,DP-Planning,1,1,49150
+S6,IDX3 l_shipdate:478 l_receiptdate:478,1,Merge All,1,1,49150
+S6,IDX3 l_shipdate:478 l_receiptdate:478,1,Separate,1,1,49150
+S6,IDX3 l_shipdate:478 l_receiptdate:478,2,DP-Planning,1,1,48803
+S6,IDX3 l_shipdate:478 l_receiptdate:478,2,Merge All,1,1,48803
+S6,IDX3 l_shipdate:478 l_receiptdate:478,2,Separate,1,1,48803
+S6,IDX3 l_shipdate:478 l_receiptdate:478,3,DP-Planning,1,1,49185
+S6,IDX3 l_shipdate:478 l_receiptdate:478,3,Merge All,1,1,49185
+S6,IDX3 l_shipdate:478 l_receiptdate:478,3,Separate,1,1,49185
+S6,IDX3 l_shipdate:478 l_receiptdate:478,4,DP-Planning,1,1,49218
+S6,IDX3 l_shipdate:478 l_receiptdate:478,4,Merge All,1,1,49218
+S6,IDX3 l_shipdate:478 l_receiptdate:478,4,Separate,1,1,49218
+S6,IDX3 l_shipdate:478 l_receiptdate:478,5,DP-Planning,1,1,48907
+S6,IDX3 l_shipdate:478 l_receiptdate:478,5,Merge All,1,1,48907
+S6,IDX3 l_shipdate:478 l_receiptdate:478,5,Separate,1,1,48907
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,1,DP-Planning,15,2,11754
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,1,Merge All,15,1,1000169
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,1,Separate,15,15,54217
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,2,DP-Planning,15,2,11644
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,2,Merge All,15,1,1000159
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,2,Separate,15,15,53576
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,3,DP-Planning,15,2,11629
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,3,Merge All,15,1,1000056
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,3,Separate,15,15,54328
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,4,DP-Planning,15,2,11672
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,4,Merge All,15,1,1000187
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,4,Separate,15,15,53430
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,5,DP-Planning,15,2,11653
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,5,Merge All,15,1,1000116
+S7,IDX2 o_totalprice:1421876 o_orderdate:956,5,Separate,15,15,53729
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,1,DP-Planning,1,1,11307
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,1,Merge All,1,1,11307
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,1,Separate,1,1,11307
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,2,DP-Planning,1,1,11334
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,2,Merge All,1,1,11334
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,2,Separate,1,1,11334
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,3,DP-Planning,1,1,11128
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,3,Merge All,1,1,11128
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,3,Separate,1,1,11128
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,4,DP-Planning,1,1,11450
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,4,Merge All,1,1,11450
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,4,Separate,1,1,11450
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,5,DP-Planning,1,1,11354
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,5,Merge All,1,1,11354
+S7,IDX3 o_orderdate:956 o_totalprice:1421876,5,Separate,1,1,11354
+S7,IDX3 o_orderkey:93750 o_orderdate:956,1,DP-Planning,64,64,408952
+S7,IDX3 o_orderkey:93750 o_orderdate:956,1,Merge All,64,1,1484777
+S7,IDX3 o_orderkey:93750 o_orderdate:956,1,Separate,64,64,506453
+S7,IDX3 o_orderkey:93750 o_orderdate:956,2,DP-Planning,64,64,414558
+S7,IDX3 o_orderkey:93750 o_orderdate:956,2,Merge All,64,1,1484791
+S7,IDX3 o_orderkey:93750 o_orderdate:956,2,Separate,64,64,512029
+S7,IDX3 o_orderkey:93750 o_orderdate:956,3,DP-Planning,64,64,416583
+S7,IDX3 o_orderkey:93750 o_orderdate:956,3,Merge All,64,1,1484451
+S7,IDX3 o_orderkey:93750 o_orderdate:956,3,Separate,64,64,514608
+S7,IDX3 o_orderkey:93750 o_orderdate:956,4,DP-Planning,64,64,416610
+S7,IDX3 o_orderkey:93750 o_orderdate:956,4,Merge All,64,1,1484883
+S7,IDX3 o_orderkey:93750 o_orderdate:956,4,Separate,64,64,514969
+S7,IDX3 o_orderkey:93750 o_orderdate:956,5,DP-Planning,64,64,414874
+S7,IDX3 o_orderkey:93750 o_orderdate:956,5,Merge All,64,1,1484573
+S7,IDX3 o_orderkey:93750 o_orderdate:956,5,Separate,64,64,512491
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,1,DP-Planning,176,17,152363
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,1,Merge All,176,1,1413863
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,1,Separate,176,176,1137209
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,2,DP-Planning,176,17,154838
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,2,Merge All,176,1,1413811
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,2,Separate,176,176,1150250
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,3,DP-Planning,176,17,154667
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,3,Merge All,176,1,1413793
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,3,Separate,176,176,1155037
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,4,DP-Planning,176,17,154320
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,4,Merge All,176,1,1413779
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,4,Separate,176,176,1154205
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,5,DP-Planning,176,17,154006
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,5,Merge All,176,1,1413747
+S7,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,5,Separate,176,176,1153106
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,1,DP-Planning,43,6,42812
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,1,Merge All,43,1,81341
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,1,Separate,43,43,211490
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,2,DP-Planning,43,6,42495
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,2,Merge All,43,1,81477
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,2,Separate,43,43,216166
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,3,DP-Planning,43,6,42524
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,3,Merge All,43,1,81447
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,3,Separate,43,43,219733
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,4,DP-Planning,43,6,42917
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,4,Merge All,43,1,81121
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,4,Separate,43,43,217054
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,5,DP-Planning,43,6,42956
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,5,Merge All,43,1,81441
+S7,IDX3 o_totalprice:1421876 o_orderdate:956,5,Separate,43,43,216996
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,1,DP-Planning,30,6,101124
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,1,Merge All,30,1,1000169
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,1,Separate,30,30,177758
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,2,DP-Planning,30,6,101128
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,2,Merge All,30,1,1000159
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,2,Separate,30,30,177616
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,3,DP-Planning,30,6,101440
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,3,Merge All,30,1,1000056
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,3,Separate,30,30,178472
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,4,DP-Planning,30,6,100947
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,4,Merge All,30,1,1000187
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,4,Separate,30,30,177211
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,5,DP-Planning,30,6,101189
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,5,Merge All,30,1,1000116
+S8,IDX2 o_totalprice:1421876 o_orderdate:956,5,Separate,30,30,177927
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,1,DP-Planning,11,3,93137
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,1,Merge All,11,1,192215
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,1,Separate,11,11,126519
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,2,DP-Planning,11,3,93489
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,2,Merge All,11,1,192307
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,2,Separate,11,11,127718
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,3,DP-Planning,11,3,93329
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,3,Merge All,11,1,192152
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,3,Separate,11,11,128481
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,4,DP-Planning,11,3,93732
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,4,Merge All,11,1,192522
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,4,Separate,11,11,128695
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,5,DP-Planning,11,3,93575
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,5,Merge All,11,1,192344
+S8,IDX3 o_orderdate:956 o_totalprice:1421876,5,Separate,11,11,128570
+S8,IDX3 o_orderkey:93750 o_orderdate:956,1,DP-Planning,64,64,627971
+S8,IDX3 o_orderkey:93750 o_orderdate:956,1,Merge All,64,1,1488137
+S8,IDX3 o_orderkey:93750 o_orderdate:956,1,Separate,64,64,725472
+S8,IDX3 o_orderkey:93750 o_orderdate:956,2,DP-Planning,64,64,633273
+S8,IDX3 o_orderkey:93750 o_orderdate:956,2,Merge All,64,1,1488189
+S8,IDX3 o_orderkey:93750 o_orderdate:956,2,Separate,64,64,730744
+S8,IDX3 o_orderkey:93750 o_orderdate:956,3,DP-Planning,64,64,635340
+S8,IDX3 o_orderkey:93750 o_orderdate:956,3,Merge All,64,1,1487958
+S8,IDX3 o_orderkey:93750 o_orderdate:956,3,Separate,64,64,733365
+S8,IDX3 o_orderkey:93750 o_orderdate:956,4,DP-Planning,64,64,635642
+S8,IDX3 o_orderkey:93750 o_orderdate:956,4,Merge All,64,1,1488279
+S8,IDX3 o_orderkey:93750 o_orderdate:956,4,Separate,64,64,734001
+S8,IDX3 o_orderkey:93750 o_orderdate:956,5,DP-Planning,64,64,633222
+S8,IDX3 o_orderkey:93750 o_orderdate:956,5,Merge All,64,1,1487995
+S8,IDX3 o_orderkey:93750 o_orderdate:956,5,Separate,64,64,730839
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,1,DP-Planning,208,39,473594
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,1,Merge All,208,1,1438498
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,1,Separate,208,208,1696165
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,2,DP-Planning,208,38,477099
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,2,Merge All,208,1,1438536
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,2,Separate,208,208,1711158
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,3,DP-Planning,208,37,478452
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,3,Merge All,208,1,1438604
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,3,Separate,208,208,1718958
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,4,DP-Planning,208,37,478599
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,4,Merge All,208,1,1438495
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,4,Separate,208,208,1718246
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,5,DP-Planning,208,39,477262
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,5,Merge All,208,1,1438594
+S8,IDX3 o_orderkey:375000 o_totalprice:5687501 o_orderdate:3821,5,Separate,208,208,1715123
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,1,DP-Planning,50,12,155228
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,1,Merge All,50,1,428027
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,1,Separate,50,50,339837
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,2,DP-Planning,50,12,155151
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,2,Merge All,50,1,428136
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,2,Separate,50,50,344521
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,3,DP-Planning,50,12,155351
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,3,Merge All,50,1,428305
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,3,Separate,50,50,348099
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,4,DP-Planning,50,12,155920
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,4,Merge All,50,1,427964
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,4,Separate,50,50,345467
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,5,DP-Planning,50,12,156226
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,5,Merge All,50,1,428144
+S8,IDX3 o_totalprice:1421876 o_orderdate:956,5,Separate,50,50,345782

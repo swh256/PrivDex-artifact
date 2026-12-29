@@ -1,0 +1,74 @@
+{
+ "benchmark": "forest",
+ "delimiter": "|",
+ "has_header": true,
+ "tables": [
+  {
+   "name": "forest",
+   "role": "fact",
+   "path": "raw/forest.tbl",
+   "columns": [
+    {
+     "name": "elevation",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 3391
+    },
+    {
+     "name": "aspect",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 360
+    },
+    {
+     "name": "slope",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 90
+    },
+    {
+     "name": "hydro_h",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 16383
+    },
+    {
+     "name": "hydro_v",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 6782
+    },
+    {
+     "name": "roads",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 16383
+    },
+    {
+     "name": "shade_9",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 255
+    },
+    {
+     "name": "shade_12",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 255
+    },
+    {
+     "name": "shade_15",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 255
+    },
+    {
+     "name": "fire",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 16383
+    }
+   ]
+  }
+ ]
+}

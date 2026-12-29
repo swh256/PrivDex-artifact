@@ -1,0 +1,7 @@
+{
+  "indexes": [
+    {"kind": "special_index", "table": "lineitem", "column": "l_shipdate", "rows_per_bin": 256, "epsilon": 3.0, "delta": 1e-08},
+    {"kind": "special_index", "table": "orders", "column": "o_orderdate", "rows_per_bin": 256, "epsilon": 3.0, "delta": 1e-08},
+    {"kind": "special_index", "table": "customer", "column": "c_mktsegment", "rows_per_bin": 256, "epsilon": 3.0, "delta": 1e-08}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+"M1": {"table": "lineitem", "where": "l_shipdate >= date '1995-09-01' and l_shipdate < date '1995-10-01'", "rows": 75983},
+"M1_1992": {"table": "lineitem", "where": "l_shipdate >= date '1992-09-01' and l_shipdate < date '1992-10-01'", "rows": 74042},
+"M1_1994": {"table": "lineitem", "where": "l_shipdate >= date '1994-09-01' and l_shipdate < date '1994-10-01'", "rows": 75306},
+"M1_1996": {"table": "lineitem", "where": "l_shipdate >= date '1996-09-01' and l_shipdate < date '1996-10-01'", "rows": 75254},
+"M1_1997": {"table": "lineitem", "where": "l_shipdate >= date '1997-09-01' and l_shipdate < date '1997-10-01'", "rows": 74876},
+"Q6": {"table": "lineitem", "where": "l_shipdate >= date '1994-01-01' and l_shipdate < date '1995-01-01' and l_discount >= 5 and l_discount <= 7 and l_quantity < 24", "rows": 114160},
+"Q6_shipdate": {"table": "lineitem", "where": "l_shipdate >= date '1994-01-01' and l_shipdate < date '1995-01-01'", "rows": 909455},
+"Q12_MAIL": {"table": "lineitem", "where": "l_shipmode = 'MAIL' and l_q12ok = 1 and l_receiptdate >= date '1994-01-01' and l_receiptdate < date '1995-01-01'", "rows": 15526},
+"S1": {"table": "lineitem", "where": "l_shipdate >= date '1994-01-01' and l_shipdate < date '1994-02-01' and l_discount = 6 and l_quantity < 5", "rows": 558},
+"S2": {"table": "lineitem", "where": "l_shipdate >= date '1993-01-01' and l_shipdate < date '1998-01-01' and l_discount = 6 and l_quantity < 50", "rows": 405278},
+"S3": {"table": "lineitem", "where": "l_shipdate >= date '1993-01-01' and l_shipdate < date '1996-01-01' and l_discount >= 2 and l_discount <= 8 and l_quantity < 40", "rows": 1357040},
+"S4": {"table": "lineitem", "where": "l_shipdate >= date '1995-01-01' and l_shipdate < date '1995-02-01' and l_receiptdate >= date '1995-01-01' and l_receiptdate < date '1995-03-01'", "rows": 77109},
+"S5": {"table": "lineitem", "where": "l_shipdate >= date '1995-01-01' and l_shipdate < date '1996-01-01' and l_receiptdate >= date '1995-01-01' and l_receiptdate < date '1996-01-01'", "rows": 876511},
+"S6": {"table": "lineitem", "where": "l_shipdate >= date '1995-01-01' and l_shipdate < date '1995-02-01' and l_receiptdate >= date '1995-02-15' and l_receiptdate < date '1995-04-01'", "rows": 11408},
+"S7": {"table": "orders", "where": "o_orderdate >= date '1995-01-01' and o_orderdate < date '1995-02-01' and o_totalprice > 30000000", "rows": 1066},
+"S8": {"table": "orders", "where": "o_orderdate >= date '1995-01-01' and o_orderdate < date '1996-01-01' and o_totalprice > 20000000", "rows": 68500}
+}

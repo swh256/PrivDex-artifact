@@ -1,0 +1,20 @@
+{
+  "description": "E8, five TPC-H queries at scale factor 1: PrivDex under five index budgets eps_idx, eps_sel = 1",
+  "workload": "tpch",
+  "dataset": "tpch/sf1",
+  "queries": "../../workloads/tpch5.sql",
+  "expected": "../../workloads/tpch5.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "PrivDex_eps0.5", "index": {"advisor": "configs/advisor_eps0.5.json"}},
+    {"name": "PrivDex_eps1", "index": {"advisor": "configs/advisor_eps1.json"}},
+    {"name": "PrivDex_eps2", "index": {"advisor": "../../tools/advisor/advisor_params.json"}},
+    {"name": "PrivDex_eps4", "index": {"advisor": "configs/advisor_eps4.json"}},
+    {"name": "PrivDex_eps8", "index": {"advisor": "configs/advisor_eps8.json"}}
+  ],
+  "runs": 2,
+  "warmup": 0,
+  "settle_seconds": 60,
+  "aggregate": "mean",
+  "isolate": true
+}

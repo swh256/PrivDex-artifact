@@ -1,0 +1,25 @@
+{
+  "description": "IDX1 and IDX2 on Q6, five grid resolutions at eps_idx 2",
+  "workload": "micro",
+  "dataset": "tpch/sf1",
+  "queries": "../../workloads/micro.sql",
+  "select": "Q6",
+  "expected": "../../workloads/micro.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "IDX1_bin1024", "index": "configs/IDX1_bin1024.json"},
+    {"name": "IDX1_bin512", "index": "configs/IDX1_bin512.json"},
+    {"name": "IDX1_bin256", "index": "configs/IDX1_bin256.json"},
+    {"name": "IDX1_bin128", "index": "configs/IDX1_bin128.json"},
+    {"name": "IDX1_bin64", "index": "configs/IDX1_bin64.json"},
+    {"name": "IDX2_bits2", "index": "configs/IDX2_bits2.json"},
+    {"name": "IDX2_bits3", "index": "configs/IDX2_bits3.json"},
+    {"name": "IDX2_bits4", "index": "configs/IDX2_bits4.json"},
+    {"name": "IDX2_bits5", "index": "configs/IDX2_bits5.json"},
+    {"name": "IDX2_bits6", "index": "configs/IDX2_bits6.json"}
+  ],
+  "runs": 3,
+  "warmup": 1,
+  "aggregate": "median",
+  "isolate": true
+}

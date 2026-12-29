@@ -1,0 +1,16 @@
+{
+  "description": "One-month ranges of l_shipdate on TPC-H@SF1: a warm-up run, then the median of three",
+  "workload": "micro",
+  "dataset": "tpch/sf1",
+  "queries": "../../workloads/micro.sql",
+  "select": "M1,M1_1992,M1_1994,M1_1996,M1_1997",
+  "expected": "../../workloads/micro.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "SPECIAL+rule", "index": "../e2_ablation/configs/rule_special_index.json"},
+    {"name": "IDX1+rule", "index": "../e2_ablation/configs/rule_idx1.json"}
+  ],
+  "runs": 3,
+  "warmup": 1,
+  "aggregate": "median"
+}

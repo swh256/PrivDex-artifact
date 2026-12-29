@@ -1,0 +1,38 @@
+{
+ "benchmark": "census",
+ "delimiter": "|",
+ "has_header": true,
+ "tables": [
+  {
+   "name": "person",
+   "role": "fact",
+   "path": "raw/person.tbl",
+   "columns": [
+    {
+     "name": "sex",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 1
+    },
+    {
+     "name": "hispanic",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 1
+    },
+    {
+     "name": "race",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 63
+    },
+    {
+     "name": "age",
+     "type": "int32",
+     "domain_min": 0,
+     "domain_max": 114
+    }
+   ]
+  }
+ ]
+}

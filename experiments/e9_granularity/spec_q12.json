@@ -1,0 +1,20 @@
+{
+  "description": "IDX3 on Q12_MAIL, five grid resolutions at eps_idx 2",
+  "workload": "micro",
+  "dataset": "tpch/sf1",
+  "queries": "../../workloads/micro.sql",
+  "select": "Q12_MAIL",
+  "expected": "../../workloads/micro.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "IDX3_bits1", "index": "configs/IDX3_bits1.json"},
+    {"name": "IDX3_bits2", "index": "configs/IDX3_bits2.json"},
+    {"name": "IDX3_bits3", "index": "configs/IDX3_bits3.json"},
+    {"name": "IDX3_bits4", "index": "configs/IDX3_bits4.json"},
+    {"name": "IDX3_bits5", "index": "configs/IDX3_bits5.json"}
+  ],
+  "runs": 3,
+  "warmup": 1,
+  "aggregate": "median",
+  "isolate": true
+}

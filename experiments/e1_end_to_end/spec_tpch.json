@@ -1,0 +1,19 @@
+{
+  "description": "E1, TPC-H@SF1: five queries, a new service for each, mean of two runs",
+  "workload": "tpch",
+  "dataset": "tpch/sf1",
+  "queries": "../../workloads/tpch5.sql",
+  "expected": "../../workloads/tpch5.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "ORQ", "index": null},
+    {"name": "Random", "index": "configs/tpch_random_s{seed}.json"},
+    {"name": "SPECIAL", "index": "configs/tpch_special.json"},
+    {"name": "PrivDex", "index": {"advisor": "../../tools/advisor/advisor_params.json"}}
+  ],
+  "runs": 2,
+  "warmup": 0,
+  "settle_seconds": 60,
+  "aggregate": "mean",
+  "isolate": true
+}

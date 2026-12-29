@@ -1,0 +1,7 @@
+{
+  "indexes": [
+    {"kind": "lex_composite", "table": "customer", "ordered_columns": ["c_custkey", "c_mktsegment"], "ordered_bin_widths": [9375, 1], "epsilon": 2.0000000001, "delta": 1e-08},
+    {"kind": "hilbert", "table": "lineitem", "ordered_columns": ["l_returnflag", "l_shipdate"], "ordered_bin_widths": [1, 478], "epsilon": 2.0000000001, "delta": 1e-08},
+    {"kind": "dp_range_tree", "table": "orders", "column": "o_orderdate", "bin_width": 11, "epsilon": 2.0000000001, "delta": 1e-08}
+  ]
+}

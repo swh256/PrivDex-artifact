@@ -1,0 +1,18 @@
+{
+  "description": "E1, Census: 4,151 counting queries, one run each",
+  "workload": "census",
+  "dataset": "census",
+  "queries": "../../workloads/census.sql",
+  "expected": "../../workloads/census.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "ORQ", "index": null},
+    {"name": "Random", "index": "configs/census_random_s{seed}.json"},
+    {"name": "SPECIAL", "index": "configs/census_special.json"},
+    {"name": "PrivDex", "index": {"advisor": "../../tools/advisor/advisor_params.json"}}
+  ],
+  "runs": 1,
+  "warmup": 0,
+  "settle_seconds": 60,
+  "isolate": false
+}

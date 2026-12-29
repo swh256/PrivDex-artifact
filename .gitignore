@@ -1,0 +1,28 @@
+# Builds
+/build*/
+compile_commands.json
+
+# Installed by scripts/setup.sh
+/external/duckdb/
+
+# Results of your own runs; results/paper/ holds the paper's records
+/out*/
+nohup.out
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors and personal files
+.cache/
+.idea/
+.vscode/
+.DS_Store
+.env
+*.swp
+*~

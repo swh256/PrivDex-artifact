@@ -1,0 +1,28 @@
+[
+  {"queries": ["Q6", "S1", "S2", "S3"], "table": "lineitem", "indexes": [
+    {"kind": "hilbert", "bin_widths": {"l_quantity": 4, "l_discount": 1, "l_shipdate": 3821}},
+    {"kind": "lex_composite", "bin_widths": {"l_discount": 1, "l_quantity": 4, "l_shipdate": 3821}},
+    {"kind": "lex_composite", "bin_widths": {"l_orderkey": 750000, "l_quantity": 7, "l_discount": 2, "l_shipdate": 7642}},
+    {"kind": "lex_composite", "bin_widths": {"l_quantity": 4, "l_discount": 1, "l_shipdate": 3821}},
+    {"kind": "lex_composite", "bin_widths": {"l_shipdate": 3821, "l_quantity": 4, "l_discount": 1}}
+  ]},
+  {"queries": ["Q6"], "table": "lineitem", "indexes": [
+    {"kind": "lex_composite", "bin_widths": {"l_orderkey": 1500000, "l_quantity": 13, "l_discount": 3, "l_shipdate": 15283, "l_receiptdate": 15283, "l_shipmode": 3, "l_q12ok": 1}}
+  ]},
+  {"queries": ["S4", "S5", "S6"], "table": "lineitem", "indexes": [
+    {"kind": "hilbert", "bin_widths": {"l_shipdate": 956, "l_receiptdate": 956}},
+    {"kind": "hilbert", "bin_widths": {"l_shipdate": 478, "l_receiptdate": 478}},
+    {"kind": "lex_composite", "bin_widths": {"l_orderkey": 375000, "l_shipdate": 3821, "l_receiptdate": 3821}},
+    {"kind": "lex_composite", "bin_widths": {"l_receiptdate": 956, "l_shipdate": 956}},
+    {"kind": "lex_composite", "bin_widths": {"l_receiptdate": 478, "l_shipdate": 478}},
+    {"kind": "lex_composite", "bin_widths": {"l_shipdate": 956, "l_receiptdate": 956}},
+    {"kind": "lex_composite", "bin_widths": {"l_shipdate": 478, "l_receiptdate": 478}}
+  ]},
+  {"queries": ["S7", "S8"], "table": "orders", "indexes": [
+    {"kind": "hilbert", "bin_widths": {"o_totalprice": 1421876, "o_orderdate": 956}},
+    {"kind": "lex_composite", "bin_widths": {"o_orderdate": 956, "o_totalprice": 1421876}},
+    {"kind": "lex_composite", "bin_widths": {"o_orderkey": 93750, "o_orderdate": 956}},
+    {"kind": "lex_composite", "bin_widths": {"o_orderkey": 375000, "o_totalprice": 5687501, "o_orderdate": 3821}},
+    {"kind": "lex_composite", "bin_widths": {"o_totalprice": 1421876, "o_orderdate": 956}}
+  ]}
+]

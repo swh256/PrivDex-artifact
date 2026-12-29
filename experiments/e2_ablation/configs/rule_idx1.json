@@ -1,0 +1,7 @@
+{
+  "indexes": [
+    {"kind": "dp_range_tree", "table": "lineitem", "column": "l_shipdate", "bin_width": 3, "epsilon": 2.0, "delta": 1e-08},
+    {"kind": "dp_range_tree", "table": "orders", "column": "o_orderdate", "bin_width": 11, "epsilon": 2.0, "delta": 1e-08},
+    {"kind": "dp_range_tree", "table": "customer", "column": "c_mktsegment", "bin_width": 1, "epsilon": 2.0, "delta": 1e-08}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "indexes": [
+    {"kind": "dp_range_tree", "table": "customer", "column": "c_custkey", "bin_width": 256, "epsilon": 2.0000000001, "delta": 1e-08},
+    {"kind": "lex_composite", "table": "lineitem", "ordered_columns": ["l_orderkey", "l_quantity", "l_discount", "l_shipdate"], "ordered_bin_widths": [750000, 7, 2, 7642], "epsilon": 2.0000000001, "delta": 1e-08},
+    {"kind": "lex_composite", "table": "orders", "ordered_columns": ["o_custkey", "o_orderdate"], "ordered_bin_widths": [2344, 956], "epsilon": 2.0000000001, "delta": 1e-08}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "description": "Panels (a) and (b): tuples read on two single-table queries. Run it with --plan-only.",
+  "workload": "micro",
+  "dataset": "tpch/sf1",
+  "queries": "../../workloads/micro.sql",
+  "select": "M1,Q6",
+  "expected": "../../workloads/micro.expected.json",
+  "seeds": [1, 2, 3, 4, 5],
+  "arms": [
+    {"name": "ORQ", "index": null},
+    {"name": "IDX1", "index": "configs/range_idx1.json"},
+    {"name": "IDX2", "index": "configs/range_idx2.json"},
+    {"name": "IDX3", "index": "configs/range_idx3.json"}
+  ],
+  "runs": 3,
+  "warmup": 1,
+  "aggregate": "median",
+  "isolate": true
+}
