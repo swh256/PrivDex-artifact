@@ -72,17 +72,17 @@ def draw(months: dict[str, tuple[float, float, int]], ratios: dict[str, float]) 
     reads.set_xlim(-0.6, len(months) - 0.4)
     reads.yaxis.set_major_locator(MultipleLocator(250))
     reads.set_ylabel("Tuples read (k)", fontsize=p.SIZE["axis"])
+    width = 0.24
     for i, value in enumerate(ratios.values()):
-        time.bar(i, value, 0.34, zorder=3, **p.fill("SPECIAL"))
-        labels.append(p.bar_label(time, i, value, p.ratio(value)))
-    time.axhline(1, **p.AT_ONE)
-    style = {"fontsize": p.SIZE["tick"], "color": "#555555", "ha": "left"}
-    p.bar_label(time, -0.52, 1, "IDX1", gap=1.5, **style)
+        left, right = i - (width + gap) / 2, i + (width + gap) / 2
+        for x, height, name in ((left, value, "SPECIAL"), (right, 1, "IDX1")):
+            time.bar(x, height, width, zorder=3, **p.fill(name))
+            labels.append(p.bar_label(time, x, height, p.ratio(height)))
     time.set_xticks(range(len(ratios)), ratios)
     time.set_xlim(-0.55, len(ratios) - 0.45)
     time.yaxis.set_major_locator(MultipleLocator(2))
-    time.yaxis.set_major_formatter(FuncFormatter(lambda value, _: f"{value:.2f}"))
-    time.set_ylabel("Online time", fontsize=p.SIZE["axis"])
+    time.yaxis.set_major_formatter(FuncFormatter(lambda value, _: f"{value:.0f}"))
+    time.set_ylabel("Online time\n(IDX1 = 1)", fontsize=p.SIZE["axis"])
     for ax, letter in ((reads, "(a)"), (time, "(b)")):
         p.inner_text(ax, 0.015, 0.98, letter)
         p.clean_axes(ax)
@@ -93,7 +93,6 @@ def draw(months: dict[str, tuple[float, float, int]], ratios: dict[str, float]) 
     ]
     p.legend(fig, handles)
     p.fit_tops(labels)
-    fig.align_ylabels([reads, time])
     return fig
 
 

@@ -157,11 +157,13 @@ def draw(points: dict[str, Point]) -> Figure:
     ax.tick_params(length=2.5, width=0.6, pad=2)
     ax.spines[["left", "bottom"]].set_linewidth(0.7)
     ax.set_xlabel("Predicted cost (billion what-if units)", fontsize=p.SIZE["axis"], labelpad=2)
-    ax.set_ylabel("Measured time / advisor", fontsize=p.SIZE["axis"], labelpad=2)
-    place = {"loc": "upper center", "bbox_to_anchor": (0.5, 1.0), "ncol": 2, "borderpad": 0.4}
+    ax.set_ylabel("Measured time\n(advisor = 1)", fontsize=p.SIZE["axis"], labelpad=2)
+    left, right = 0.1731, 0.99
+    middle = (left + right) / 2
+    place = {"loc": "upper center", "bbox_to_anchor": (middle, 1.0), "ncol": 2, "borderpad": 0.4}
     space = {"handlelength": 2.0, "handletextpad": 0.3, "columnspacing": 0.9, "borderaxespad": 0.1}
     p.legend(fig, handles, labelspacing=0.5, labelcolor=p.INK, **place, **space)
-    fig.subplots_adjust(top=0.85, right=0.99)
+    fig.subplots_adjust(top=0.85, left=left, right=right)
     return fig
 
 

@@ -82,7 +82,7 @@ def report(points: Points) -> None:
 def draw(points: Points) -> plt.Figure:
     """One panel per workload."""
     fig, axes = plt.subplots(1, 3, figsize=(3.35, 1.2), sharey=True)
-    fig.subplots_adjust(left=0.125, right=0.972, top=0.785, bottom=0.265, wspace=0.24)
+    fig.subplots_adjust(left=0.158, right=0.972, top=0.785, bottom=0.265, wspace=0.24)
     style = {"lw": 1.2, "mec": "white", "mew": 0.5}
     for ax, (workload, title) in zip(axes, PANELS.items(), strict=True):
         for method in METHODS:
@@ -106,10 +106,10 @@ def draw(points: Points) -> plt.Figure:
         ax.tick_params(labelsize=6.6, length=2.5, pad=2, colors=p.INK)
         ax.set_title(title, fontsize=7.5, pad=1.5, color=p.INK)
     text = {"fontsize": 7.2, "color": p.INK}
-    axes[0].set_ylabel("Relative cost", **text)
-    fig.supxlabel(r"Selection budget $\varepsilon_{\mathrm{sel}}$", x=0.555, y=0.02, **text)
+    axes[0].set_ylabel("Relative cost\n(noise-free = 1)", **text)
+    fig.supxlabel(r"Selection budget $\varepsilon_{\mathrm{sel}}$", x=0.572, y=0.02, **text)
     handles = [Line2D([], [], ms=3.8, **style, **LOOK[method]) for method in METHODS]
-    place = {"loc": "upper center", "bbox_to_anchor": (0.555, 1.065), "ncol": 2}
+    place = {"loc": "upper center", "bbox_to_anchor": (0.572, 1.065), "ncol": 2}
     look = {"frameon": False, "fontsize": 7.2, "labelcolor": p.INK, "handlelength": 2.6}
     fig.legend(handles=handles, **place, **look)
     return fig
