@@ -1,8 +1,16 @@
 # PrivDex
 
 Artifact of the paper "PrivDex: Workload-Aware Private Indexing System for Secure Outsourced Databases": the system,
-scripts for the three datasets, one folder per experiment, and the records behind the paper's figures and
-Table 3.
+scripts for the three datasets, one folder per experiment, the records behind the paper's figures and Table 3, and the
+paper's appendix.
+
+> **Appendix of the paper: [appendix.pdf](appendix.pdf)** (10 pages)
+>
+> - A: formal analysis, the proofs of the overhead bounds in Table 1
+> - B: sensitivity of private selection, the proof of Theorem 1
+> - C: evaluation workloads, with the rewritten queries (their files are in [workloads/](workloads/README.md))
+>
+> It continues the numbering of the paper: sections, theorems, figures, tables and references have the paper's numbers.
 
 PrivDex answers SQL queries on secret-shared tables with two servers. The data owner builds indexes with
 differentially private bounds, so that the servers scan a part of a table instead of all of it, and a private
@@ -128,6 +136,7 @@ paper is a drawing; Tables 1 and 2 hold no measurements.
 
 ## Repository
 
+- [appendix.pdf](appendix.pdf) — the paper's appendix: proofs and workloads
 - [docs/](docs/README.md) — architecture, index kinds and their names, supported SQL
 - [src/](src/README.md), [include/](include/README.md) — the system, C++20
 - [tools/](tools/README.md) — the data owner's programs (advisor, snapshot, index build), plan inspection, calibration
